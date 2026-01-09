@@ -1,0 +1,5 @@
+Experiment ID,Model Type,Hyperparameters,Preprocessing,Feature Selection,Train/Test Split,MSE,R2
+EXP-01,Linear Regression,Default,None,All,80/20,0.3900,0.4032
+EXP-02,Ridge,alpha=1.0,Standardization,Correlation-based,80/20,0.3900,0.4032
+EXP-03,Random Forest,n_estimators=50 depth=10,None,All,80/20,0.3266,0.5002
+EXP-04,Random Forest,n_estimators=100 depth=15,None,Selected,80/20,0.3021,0.5377
